@@ -52,7 +52,7 @@ from sklearn.model_selection import KFold
 from scipy.optimize import minimize
 
 # Set TabPFN token — add to Kaggle secrets as TABPFN_TOKEN
-TABPFN_TOKEN = os.environ.get("TABPFN_TOKEN", "tabpfn_sk_bnf2GwUEDcO5PnEm9Za1y9y0lYryUlx_8VP2tehACok")
+TABPFN_TOKEN = os.environ.get("TABPFN_TOKEN", "YOUR_TABPFN_API_KEY")
 if TABPFN_TOKEN:
     os.environ["TABPFN_TOKEN"] = TABPFN_TOKEN
     print("TabPFN token set")

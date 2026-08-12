@@ -1,6 +1,6 @@
 # =============================================================================
 # EXPERIMENT C: TabPFN v2 — Authenticated
-# API key: tabpfn_sk_bnf2GwUEDcO5PnEm9Za1y9y0lYryUlx_8VP2tehACok
+# API key: YOUR_TABPFN_API_KEY
 #
 # TabPFN v2 does in-context Bayesian inference over synthetic priors.
 # Unlike gradient boosting it has a fundamentally different inductive bias.
@@ -15,7 +15,7 @@
 # =============================================================================
 
 import os
-os.environ["TABPFN_TOKEN"] = "tabpfn_sk_bnf2GwUEDcO5PnEm9Za1y9y0lYryUlx_8VP2tehACok"
+os.environ["TABPFN_TOKEN"] = "YOUR_TABPFN_API_KEY"
 
 import warnings; warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd

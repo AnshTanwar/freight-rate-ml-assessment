@@ -191,7 +191,7 @@ def prn(name,yt,yp):
 print("\n"+"="*65)
 print("A. TabPFN v2 FIXED (ignore_pretraining_limits=True)")
 print("="*65)
-os.environ["TABPFN_TOKEN"]="tabpfn_sk_bnf2GwUEDcO5PnEm9Za1y9y0lYryUlx_8VP2tehACok"
+os.environ["TABPFN_TOKEN"]="YOUR_TABPFN_API_KEY"
 os.environ["TABPFN_ALLOW_CPU_LARGE_DATASET"]="1"
 try:
     from tabpfn import TabPFNRegressor

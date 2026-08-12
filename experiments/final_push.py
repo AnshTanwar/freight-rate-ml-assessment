@@ -181,7 +181,7 @@ for name,path in [("sens_best","/tmp/sens_val_preds.npy"),
 print("\n"+"="*65)
 print("A. TabPFN v2 (6×8k ensembles)")
 print("="*65)
-import os; os.environ["TABPFN_TOKEN"]="tabpfn_sk_bnf2GwUEDcO5PnEm9Za1y9y0lYryUlx_8VP2tehACok"
+import os; os.environ["TABPFN_TOKEN"]="YOUR_TABPFN_API_KEY"
 try:
     from tabpfn import TabPFNRegressor
     import gc

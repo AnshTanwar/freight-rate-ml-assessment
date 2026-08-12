@@ -23,3 +23,12 @@ scorer_results/
 
 # Local prediction cache
 /tmp/
+
+# Allow december chart
+!scorer_results/
+!scorer_results/*.png
+
+# Environment variables (never push)
+.env
+.env.local
+.env.production

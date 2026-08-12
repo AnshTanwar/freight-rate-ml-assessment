@@ -24,7 +24,7 @@ from catboost import CatBoostRegressor, Pool
 
 Path("outputs").mkdir(exist_ok=True)
 SEED = 42; np.random.seed(SEED)
-TABPFN_TOKEN = "tabpfn_sk_bnf2GwUEDcO5PnEm9Za1y9y0lYryUlx_8VP2tehACok"
+TABPFN_TOKEN = "YOUR_TABPFN_API_KEY"
 
 # ── Data ──
 df  = pd.read_csv("train-test.csv")
