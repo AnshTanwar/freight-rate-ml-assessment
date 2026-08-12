@@ -1,0 +1,25 @@
+# Large data files — download separately
+train-test.csv
+validation.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp outputs
+catboost_info/
+outputs/
+scorer_results/
+*.log
+
+# Local prediction cache
+/tmp/
